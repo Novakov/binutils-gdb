@@ -20,7 +20,8 @@ jobs:
           install: >-
             base-devel
             mingw-w64-x86_64-toolchain
-            mingw-w64-x86_64-diffutils
+            bison
+            flex
             git
             zip
             make
